@@ -1,0 +1,1 @@
+# made_easy_studio_chrome_plugin
